@@ -7,7 +7,6 @@ import SheetBrowser from "./components/SheetBrowser";
 import Problemspage from "./components/Problemspage";
 import Streak from "./components/Streak";
 import Weekly from "./components/Weekly";
-import Hard from "./components/Hard";
 import Login from "./components/Login";
 import Register from "./components/Register";
 import { getProblems } from "./services/api";
@@ -96,14 +95,6 @@ function App() {
       element: (
         <ProtectedRoute>
           <Weekly />
-        </ProtectedRoute>
-      )
-    },
-    {
-      path: "/hard",
-      element: (
-        <ProtectedRoute>
-          <Hard />
         </ProtectedRoute>
       )
     },
